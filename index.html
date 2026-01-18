@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Divyanshi</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#000;
+}
+
+/* ===== PAGES ===== */
+  .page{
+  display:none;
+  min-height:100vh;
+  padding-bottom:90px;
+}
+.page.active{display:block}
+
+/* ===== BACKGROUND ===== */
+.bg{
+  background-size:contain;
+  background-position:center;
+  min-height:100vh;
+  position:relative;
+}
+
+/* ===== CENTER CARD ===== */
+.center{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.card{
+  background:rgba(0,0,0,0.6);
+  color:#fff;
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  max-width:100%;
+}
+
+/* ===== NORMAL ===== */
+.normal{
+  background:#ffeef4;
+  padding:20px;
+}
+
+/* ===== PAGE 2 IMAGES ===== */
+.img-small{
+  width:450px;
+  max-width:90%;
+  border-radius:20px;
+  margin:15px;
+}
+.left-img{
+  float:left;
+}
+.right-img{
+  float:right;
+}
+
+/* ===== CLEAR FLOAT ===== */
+.clear{clear:both}
+
+/* ===== HEARTS ===== */
+.hearts{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+}
+.heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:20px;
+  animation:floatUp 6s linear infinite;
+}
+@keyframes floatUp{
+  to{transform:translateY(-110vh);opacity:0}
+}
+
+/* ===== NAV ===== */
+.nav{
+  position:fixed;
+  bottom:15px;
+  left:0;
+  width:100%;
+  text-align:center;
+  z-index:999999;
+}
+.nav button{
+  padding:12px 22px;
+  font-size:15px;
+  border:none;
+  border-radius:25px;
+  background:#ff6fa5;
+  color:white;
+  cursor:pointer;
+  margin:0 6px;
+}
+
+/* ===== MAZE ===== */
+#mazeBox{
+  display:flex;
+  justify-content:center;
+  margin-top:25px;
+}
+#maze{
+  display:grid;
+  grid-template-columns:repeat(30,10px);
+  width:300px;
+  height:300px;
+}
+.cell{width:10px;height:10px}
+.wall{background:#111}
+.path{background:#fff}
+.player{background:#ff6fa5}
+.goal{background:#4caf50}
+
+#mobileControls{
+  margin-top:20px;
+  text-align:center;
+}
+
+#mobileControls button{
+  width:60px;
+  height:60px;
+  font-size:24px;
+  margin:5px;
+  border:none;
+  border-radius:12px;
+  background:#444;
+  color:white;
+}
+
+#mobileControls button:active{
+  background:#00ffcc;
+  color:black;
+}
+
+/* ===== POPUP ===== */
+#popup{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.65);
+  justify-content:center;
+  align-items:center;
+  z-index:9999999;
+}
+.popup{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+}
+body {
+  touch-action: none;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page bg active" style="background-image:url('https://i.postimg.cc/xTRHTy7r/pic1_jpg.jpg')">
+  <div class="center">
+    <div class="card">
+      <h1>Happy 15th Birthday 🎂</h1>
+      <h2> Mere Billu 💖</h2><h4>D.O.B : 24th january 2011</h4>
+</div>
+<div>
+     <<button id="startMusicBtn">Start Music</button>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+</div>
+</div>
+<div class="hearts">
+    <span class="heart" style="left:20%">💖</span>
+    <span class="heart" style="left:40%">💗</span>
+    <span class="heart" style="left:60%">💞</span>
+    <span class="heart" style="left:80%">💓</span>
+  </div>
+    </div>
+
+<!-- PAGE 2 (UPDATED) -->
+<div class="page normal">
+  <h2>Dear Divyanshi orf billu 🌸</h2>
+  <h4> kahi par bhi click kr </h4>
+
+  <img src="https://i.postimg.cc/ZnL9n4wW/pic2_jpg.jpg" class="img-small left-img">
+  <img src="https://i.postimg.cc/tCXZfngK/pic3-jpg.jpg" class="img-small right-img">
+
+  <div class="clear"></div>
+  <br>
+  </br>
+  <h3> Happppyyy birthday div, once again
+  </h3>
+  <p> hummm..... chal tere par ek paragraph likhta hu, idk kasia hoga but lets try,
+ divyanshi my best frnd and one of my fav person on this planet( ik thora cringe hogaya but chalta hai )
+ek dam unexpected friendship huii thi humari randomly, tu virat aariz and all ke dost thi isiliye mere dost bani 
+and now we are best frnds( idk why tu abhi tak mujhe apna best frnd nhi manti but mai bolunga ),
+actually tumko ek aur baat batau ik why ab tak kyu nhi batya jab starting mai, mai aya tha and attendence 
+sab nhi hoti thi tab mereko lgta tha ke parinita hee divyanshi hai but baad mai pata chala ke tu hai. 
+aurrr kya likhu smjh nhi ara rha... chal koi na agle pg mai bhi kuch likhna agay ka ussme likhunga 
+kyuki uttna dimag nhi hai ke harr pg prr kyy alag liku........    
+  </p>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page normal">
+  <h2>My Billi 🐱</h2>
+  <img src="https://i.postimg.cc/tC2ZHRZV/pic4-jpg.jpg" class="img-small right-img">
+  <p>.......... yosss mam abb agay ka continue krte hai, accha tereko yaad hai mai tereko billu ya
+billu gangster kyu bulan start kiya tha?? and itna yaad hai ye reason nhi tha ke tereko billi pasand thora 
+kuch alag tha agar yaad hai toh bata dena. yaar tu bhtt acchi haii yaar idk kyu but bhtt acchi hai
+abhi tereko hug krne ka mnn kr rha but kr nhi skta, tu yaar supporting hai, good adivicer hai, solution maker 
+hai, cute hai, gullu mullu se hai, and sabse main mere pyarri bhen, i really lobeeeeeee youu bhenn.
+</p>
+<p> bas itna hee araha likhne ke liye aur chaiye toh....</p>
+<h2> lobeeee uuu mere pyarriiii bhenaaaa </h2> 
+<p></p>
+<p></p>
+<p></p><p></p>
+<p></p>
+<p></p><p></p>
+<p></p>
+<p></p>
+<h1>My fav / Ur Special Name 😄</h1> 
+  <h3>
+    Golu molu wali topper Kutti wali
+         Billi wali bacchi
+  </h3>
+
+  <div class="clear"></div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page bg" style="background-image:url('https://i.postimg.cc/pdnp8D0v/pic5-jpg.jpg')">
+  <div class="center">
+    <div class="card">
+      <h2>I’ll always be there for you 🤍</h2>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 6 : MAZE -->
+<div class="page normal">
+  <h2 style="text-align:center">last the maze 🎁</h2>
+  <p style="text-align:center">Only legends( divyanshi ) can solve this 💀</p>
+
+  <div id="mazeBox">
+    <div id="maze">
+<div id="mobileControls">
+  <button onclick="moveUp()">⬆</button>
+  <div>
+    <button onclick="moveLeft()">⬅</button>
+    <button onclick="moveDown()">⬇</button>
+    <button onclick="moveRight()">➡</button>
+  </div>
+</div>
+</div>
+  </div>
+</div>
+
+<!-- POPUP -->
+<div id="popup">
+  <div class="popup">
+    <h3> waaha krli bhena good 💖</h3>
+    <p>You’re officially a legend( asli mai toh mai hu ) 😈</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+  <button onclick="prevPage()">⬅ Back</button>
+  <button onclick="nextPage()">Next ➡</button>
+</div>
+
+<script>
+/* ===== PAGE NAV ===== */
+let current=0;
+const pages=document.querySelectorAll(".page");
+function showPage(i){
+  pages.forEach((p,idx)=>p.classList.toggle("active",idx===i));
+}
+function nextPage(){
+  if(current < pages.length - 1){
+    current++;
+    showPage(current);
+  }
+}
+function prevPage(){
+  if(current>0){current--;showPage(current);}
+}
+showPage(current);
+
+/* ===== HARDER MAZE (still solvable) ===== */
+const mazeLayout=[
+"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+"WP   W     W   W       W    WW",
+"W WWW WWWWW W W WWWWW W WWW  W",
+"W         W   W     W W   W  W",
+"WWW W WWW W WWW WWW WWW W W  W",
+"W     W   W       W     W   WW",
+"WWWWW WWW WWW W WWWWW WWW WWWW",
+"W     W       W     W   W    W",
+"W WWW WWWWWWW WWWWW WWW WWW WW",
+"W   W  W      W   W       W WW",
+"WWW WWWWW W WWW W WWWWW WWW WW",
+"W   W     W     W     W      W",
+"W WWW WWWWW WWWWW WWW WWW W WW",
+"W     W     W   W       W W  W",
+"WWWWW WWWWW W W WWWWW W W W  W",
+"W         W W W W   W   W   WW",
+"W WWWWWWW W W WWWWW WWWWW WWWW",
+"W       W   W     W       W  W",
+"W WWWWWWWWWWWWWWWWW W WWW W  W",
+"W   W                 W   W WW",
+"WWW W WWWWWWW W WWWWWWWWWWW  W",
+"W   W       W W    WW       WW",
+"W WWW WWWWW W WWWWW W WWW W  W",
+"W   W W     W     W W       WW",
+"WWWWW W WWWWW WWW W WWWWW W WW",
+"W WWWWW W WWWWW WWWWW WW  W WW",
+"W     W   W         W     W  W",
+"W WWWWW WWWWW WWWWW WWWW  G WW",
+"W                            W",
+"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+];
+
+const maze=document.getElementById("maze");
+let px=1,py=1;
+
+function drawMaze(){
+  maze.innerHTML="";
+  for(let y=0;y<30;y++){
+    for(let x=0;x<30;x++){
+      const d=document.createElement("div");
+      d.className="cell";
+      const c=mazeLayout[y][x];
+      if(x===px&&y===py)d.classList.add("player");
+      else if(c==="W")d.classList.add("wall");
+      else if(c==="G")d.classList.add("goal");
+      else d.classList.add("path");
+      maze.appendChild(d);
+
+let startX=0, startY=0;
+
+document.addEventListener("touchstart",e=>{
+  startX = e.touches[0].clientX;
+  startY = e.touches[0].clientY;
+},{passive:true});
+
+document.addEventListener("touchend",e=>{
+  let dx = e.changedTouches[0].clientX - startX;
+  let dy = e.changedTouches[0].clientY - startY;
+
+  if(Math.abs(dx) > Math.abs(dy)){
+    if(dx > 30) moveRight();
+    if(dx < -30) moveLeft();
+  }else{
+    if(dy > 30) moveDown();
+    if(dy < -30) moveUp();
+  }
+},{passive:true});
+
+    }
+  }
+}
+drawMaze();
+
+document.addEventListener("keydown",e=>{
+  const move={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+  if(!move)return;
+  const nx=px+move[0], ny=py+move[1];
+  if(mazeLayout[ny][nx]!=="W"){
+    px=nx;py=ny;drawMaze();
+    if(mazeLayout[ny][nx]==="G"){
+      document.getElementById("popup").style.display="flex";
+    }
+  }
+});
+
+function closePopup(){
+  document.getElementById("popup").style.display="none";
+const music = document.getElementById("bgMusic");
+const btn = document.getElementById("startMusicBtn");
+
+btn.addEventListener("click", () => {
+  music.play().then(() => {
+    console.log("Music started");
+    btn.style.display = "none"; // hide button after click
+  }).catch(err => {
+    console.log("Music error:", err);
+  });
+});
+
+</script>
+
+</body>
+</html>
